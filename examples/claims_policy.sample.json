@@ -1,0 +1,8 @@
+{
+  "_readme": "Personal wording rules the checker enforces on every CV and cover letter. Write one rule for each claim you must never overstate.",
+  "header_forbidden_titles": ["Senior Product Manager"],
+  "banned_claims": [
+    {"pattern": "\\b(own(ed|s)?|owner of)\\b[^.]{0,30}\\bp&l\\b", "why": "No full P&L ownership claim: the master only supports CAC and ROI"},
+    {"pattern": "\\b(built|launched|shipped)\\s+(the\\s+)?credit[- ]scoring model", "why": "The credit-scoring work reached PRD stage only: say 'defined requirements and wrote the PRD'"}
+  ]
+}

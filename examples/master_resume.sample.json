@@ -1,0 +1,24 @@
+{
+  "_readme": "SAMPLE master resume for a fictional person. This file is the ONLY source of facts for every tailored CV and cover letter. Tailor from here every time, never from a previous variant. Confirmations and wording rules live in this readme.",
+  "version": "2026-12-15a",
+  "contact": {"name": "Asha Verma", "email": "asha.verma@example.com", "phone": "+91 90000 00000", "linkedin": "https://www.linkedin.com/in/example", "location": "Bengaluru, India"},
+  "headline_variants": {"fintech": "Product Manager | Payments & Lending | Regulated Fintech"},
+  "summary_variants": {"fintech": "Product manager with 6 years in payments and lending. Took loan-application completion from 31% to 52% and cut payment failures by 35% with smart routing."},
+  "skills": {"product": ["Product strategy", "Roadmapping", "PRD writing", "A/B testing", "User research and personas", "Stakeholder management"], "domain": ["UPI", "Payment gateways", "KYC", "Lending"], "ai_data": ["SQL", "LLM evaluation", "Amplitude"], "tech": ["REST APIs", "Rule engines", "JIRA"]},
+  "experience": [
+    {"company": "Northwind Payments", "title": "Product Manager", "location": "Bengaluru", "dates": "Mar 2022 – Present", "bullets": [
+      {"text": "Built smart routing across 4 payment gateways, cutting payment failures by 35% and refund tickets by 20%.", "tags": ["payments", "platform"]},
+      {"text": "Redesigned the loan application with prefill and upfront validation, taking completion from 31% to 52%.", "tags": ["lending", "onboarding"]},
+      {"text": "Ran 12 user interviews before each launch to build personas; set OKRs and a north-star metric for the pod.", "tags": ["research"]},
+      {"text": "Own the pod backlog in JIRA: user stories, acceptance criteria and sprint ceremonies.", "tags": ["agile"]}
+    ]},
+    {"company": "Contoso Bank", "title": "Associate Product Manager", "location": "Mumbai", "dates": "Jul 2020 – Feb 2022", "bullets": [
+      {"text": "Launched video KYC for savings accounts, with 68% of applicants completing it in one session.", "tags": ["kyc", "onboarding"]},
+      {"text": "Ran A/B tests on activation nudges that lifted 30-day account activity by 12%.", "tags": ["growth"]}
+    ]}
+  ],
+  "education": [{"school": "Example Institute of Management", "degree": "MBA", "year": 2020}, {"school": "Example Institute of Technology", "degree": "B.Tech, Computer Science", "year": 2016}],
+  "certifications": [],
+  "achievements": ["Integrated 6 partner APIs across products"],
+  "experience_totals": "About 6 years in product since Jul 2020."
+}

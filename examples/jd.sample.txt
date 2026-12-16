@@ -1,0 +1,4 @@
+Senior Product Manager, Payments (fictional job description)
+You will own the payments experience end to end: product strategy, roadmap and prioritisation for checkout, UPI and payment gateways.
+What you will do: run user research and A/B testing; write PRDs with user stories and acceptance criteria; work with engineering on smart routing and reliability; define OKRs; partner with risk and compliance on KYC.
+What we look for: 5+ years in product management in fintech; data-driven, comfortable with SQL and Amplitude; experience with REST APIs; strong stakeholder management.

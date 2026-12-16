@@ -1,0 +1,26 @@
+{
+ "blocking": [],
+ "review": [
+  "KEYWORD only as synonym, mirror JD wording if true: PRD (JD says 'prds')",
+  "KEYWORD only as synonym, mirror JD wording if true: documentation (JD says 'prds')"
+ ],
+ "notes": [
+  "pages: 1"
+ ],
+ "keywords": {
+  "jd_terms": 25,
+  "exact_pct": 88,
+  "with_synonyms_pct": 96,
+  "master_supported_ceiling_pct": 96,
+  "synonym_only": [
+   "PRD (JD says 'prds')",
+   "documentation (JD says 'prds')"
+  ],
+  "fix_now_supported_by_master": [],
+  "genuine_gaps": [
+   "engineering (x1)"
+  ],
+  "jd_tools_acronyms_to_review": []
+ },
+ "result": "PASS"
+}

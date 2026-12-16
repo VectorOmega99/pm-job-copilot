@@ -1,0 +1,27 @@
+{
+ "name": "Asha Verma",
+ "headline": "Product Manager | Payments & Lending | Regulated Fintech",
+ "contact": "Bengaluru, India | asha.verma@example.com",
+ "linkedin": "https://www.linkedin.com/in/example",
+ "title": "Asha Verma - cover letter",
+ "date": "15 December 2026",
+ "to": [
+  "Hiring Team, Payments",
+  "Acme Pay",
+  "Bengaluru"
+ ],
+ "subject": "Senior Product Manager, Payments",
+ "salutation": "Dear Hiring Team,",
+ "paras": [
+  "I make payments that fail less and finish faster, and I would like to bring that to the Payments team at Acme Pay. At Northwind Payments I built smart routing across 4 payment gateways, cutting payment failures by 35% and refund tickets by 20%.",
+  "Your role asks for someone who owns reliability together with engineering. Smart routing started as a disagreement about whether to tune the existing gateways or add new ones. We settled it with day-by-day failure data rather than opinions, then shipped the router and watched failures fall week by week.",
+  "You also ask for research-led, data-driven product work. I run 12 user interviews before each launch, and my loan-application redesign, built on prefill and upfront validation, took completion from 31% to 52%. I run the pod's backlog in JIRA and set its OKRs.",
+  "Acme Pay's move into UPI credit lines is the kind of product where reliability and trust decide adoption, and that is the problem I most want to work on next. I would bring the same habit of measuring every stage of a journey before deciding what to fix first.",
+  "I would welcome a conversation about where the team plans to start."
+ ],
+ "signoff": "Regards,",
+ "signature": [
+  "Asha Verma",
+  "Product Manager, Northwind Payments"
+ ]
+}
